@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
 | [0130-surrounded-regions](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0733-flood-fill) |
@@ -60,4 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0148-sort-list) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
