@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
 | [0130-surrounded-regions](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0200-number-of-islands) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
 | [0148-sort-list](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
 ## Bit Manipulation
