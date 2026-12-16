@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0733-flood-fill) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0733-flood-fill) |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0733-flood-fill) |
@@ -73,8 +76,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
+## String
+|  |
+| ------- |
+| [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
