@@ -77,12 +77,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0089-gray-code) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0089-gray-code) |
 ## String
 |  |
 | ------- |
 | [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
+## Math
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
