@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0130-surrounded-regions) |
+| [0189-rotate-array](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0148-sort-list) |
+| [0189-rotate-array](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0189-rotate-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -91,4 +93,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0089-gray-code) |
+| [0189-rotate-array](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
