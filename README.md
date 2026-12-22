@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0189-rotate-array) |
 ## Divide and Conquer
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0047-permutations-ii) |
 | [0148-sort-list](https://github.com/mriduulkumar13-creator/Leetcode_Solution/tree/master/0148-sort-list) |
 ## Merge Sort
